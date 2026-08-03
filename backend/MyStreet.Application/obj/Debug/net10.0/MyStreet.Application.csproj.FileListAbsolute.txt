@@ -1,0 +1,15 @@
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/bin/Debug/net10.0/MyStreet.Application.deps.json
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/bin/Debug/net10.0/MyStreet.Application.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/bin/Debug/net10.0/MyStreet.Application.pdb
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/bin/Debug/net10.0/MyStreet.Domain.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/bin/Debug/net10.0/MyStreet.Domain.pdb
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.csproj.AssemblyReference.cache
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.AssemblyInfoInputs.cache
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.AssemblyInfo.cs
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.csproj.CoreCompileInputs.cache
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.6E09226E.Up2Date
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/refint/MyStreet.Application.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/MyStreet.Application.pdb
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Application/obj/Debug/net10.0/ref/MyStreet.Application.dll

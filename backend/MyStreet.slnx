@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MyStreet.Api/MyStreet.Api.csproj" />
+  <Project Path="MyStreet.Application/MyStreet.Application.csproj" />
+  <Project Path="MyStreet.Domain/MyStreet.Domain.csproj" />
+  <Project Path="MyStreet.Infrastructure/MyStreet.Infrastructure.csproj" />
+  <Project Path="MyStreet.Tests/MyStreet.Tests.csproj" />
+</Solution>

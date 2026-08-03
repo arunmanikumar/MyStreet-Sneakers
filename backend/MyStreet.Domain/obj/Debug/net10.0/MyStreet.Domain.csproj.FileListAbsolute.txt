@@ -1,0 +1,11 @@
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/bin/Debug/net10.0/MyStreet.Domain.deps.json
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/bin/Debug/net10.0/MyStreet.Domain.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/bin/Debug/net10.0/MyStreet.Domain.pdb
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/MyStreet.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/MyStreet.Domain.AssemblyInfoInputs.cache
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/MyStreet.Domain.AssemblyInfo.cs
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/MyStreet.Domain.csproj.CoreCompileInputs.cache
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/MyStreet.Domain.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/refint/MyStreet.Domain.dll
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/MyStreet.Domain.pdb
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Domain/obj/Debug/net10.0/ref/MyStreet.Domain.dll
