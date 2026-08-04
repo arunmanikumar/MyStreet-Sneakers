@@ -11,6 +11,7 @@
 /Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/MyStreet.Infrastructure.AssemblyInfoInputs.cache
 /Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/MyStreet.Infrastructure.AssemblyInfo.cs
 /Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/MyStreet.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/MyStreet.Infrastructure.sourcelink.json
 /Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/MyStreet.9F1BD9DB.Up2Date
 /Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/MyStreet.Infrastructure.dll
 /Users/arunmanikumarpalaniappan/Learn/MyStreet-Sneakers/backend/MyStreet.Infrastructure/obj/Debug/net10.0/refint/MyStreet.Infrastructure.dll
