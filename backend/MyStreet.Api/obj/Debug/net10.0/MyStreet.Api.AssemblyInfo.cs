@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyStreet.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b6e41adfb4ceac8c852db3382ec582a69068f0ac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d101f6be2b66613150bb81f45c64123b2eeb5af8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyStreet.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyStreet.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
