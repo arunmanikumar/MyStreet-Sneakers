@@ -1,8 +1,16 @@
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
+using Microsoft.EntityFrameworkCore;
+using MyStreet.Infrastructure.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
-
+builder.Services.AddDbContext<ApplicationDbContext>(
+    options =>
+    options.UseNpgsql(
+        builder.Configuration
+        .GetConnectionString("DefaultConnection")
+    ));
+    
 builder.Services.AddControllers();
 
 builder.Services.AddEndpointsApiExplorer();
@@ -50,5 +58,13 @@ app.MapControllers();
 
 app.MapHealthChecks("/health");
 
+using (var scope = app.Services.CreateScope())
+{
+    var db =
+        scope.ServiceProvider
+        .GetRequiredService<ApplicationDbContext>();
+
+    await DbSeeder.SeedAsync(db);
+}
 
 app.Run();
